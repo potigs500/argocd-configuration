@@ -7,7 +7,7 @@ spec:
   source:
     repoURL: https://github.com/potigs500/kubernetes-configuration.git
     targetRevision: main
-    path: helm/demo .
+    path: helm/demo
     helm:
       valueFiles:
         - values.yaml
